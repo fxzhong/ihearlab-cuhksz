@@ -17,9 +17,9 @@
     {
       "id": "surgical",
       "code": "01",
-      "title": "Vision-Guided Surgical Robot Autonomy",
+      "title": "Multimodal Surgical Robot Autonomy",
       "titleEn": "",
-      "summary": "To investigate safe, reliable and versatile surgical tasks autonomy models under complex physiological situations in minimally invasive surgeries."
+      "summary": "To investigate safe, reliable and versatile surgical tasks autonomy frameworks under complex physiological situations in minimally invasive surgeries."
     },
     {
       "id": "micro",
