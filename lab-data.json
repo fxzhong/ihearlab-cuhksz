@@ -55,7 +55,11 @@
       "authors": "",
       "summary": "Test description",
       "poster": "assets/images/work_microdiffuser.jpg",
-      "video": "assets/videos/RehabMuscle.mp4"
+      "video": "assets/videos/RehabMuscle.mp4",
+      "links": {
+        "paper": "https://arxiv.org/",
+        "code": "https://github.com/"
+      }
     },
     {
       "title": "Real-time analysis of limb rehabilitation motion and effectiveness without skeleton pre-calibration",
@@ -73,13 +77,13 @@
     },
     {
       "title": "Unified stable and modular motion control framework of robotic surgical instrument for tasks autonomy",
-      "venue": "IJRR",
+      "venue": "IJRR 2023",
       "category": "SA",
       "categoryLabel": "Surgery Autonomy",
       "authors": "",
       "summary": "Text description",
       "poster": "assets/images/work_microdiffuser.jpg",
-      "video": "assets/videos/IJRR23.mp4",
+      "video": "assets/videos/IJRR.mp4",
       "links": {
         "paper": "https://arxiv.org/",
         "project": "#",
