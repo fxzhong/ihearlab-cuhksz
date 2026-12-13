@@ -210,12 +210,24 @@
       const filterBtns = document.querySelectorAll('#work-filters .filter-btn');
       filterBtns.forEach(btn => {
         btn.addEventListener('click', () => {
+          const isActive = btn.classList.contains('active');
+  
+          // 先全部取消选中
           filterBtns.forEach(b => b.classList.remove('active'));
-          btn.classList.add('active');
-          const cat = btn.getAttribute('data-cat');
-          document.querySelectorAll('.work-card').forEach(card => {
-            card.style.display = (cat === 'all' || card.getAttribute('data-cat') === cat) ? 'flex' : 'none';
-          });
+  
+          if (isActive) {
+            // 再次点击已选中的按钮 → 反选，显示全部
+            document.querySelectorAll('.work-card').forEach(card => {
+              card.style.display = 'flex';
+            });
+          } else {
+            // 正常选中
+            btn.classList.add('active');
+            const cat = btn.getAttribute('data-cat');
+            document.querySelectorAll('.work-card').forEach(card => {
+              card.style.display = (cat === 'all' || card.getAttribute('data-cat') === cat) ? 'flex' : 'none';
+            });
+          }
         });
       });
 
