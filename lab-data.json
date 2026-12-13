@@ -60,12 +60,12 @@
       }
     },
     {
-      "title": "3D tissue reconstruction",
+      "title": "Real-time analysis of limb rehabilitation motion and effectiveness without skeleton pre-calibration",
       "venue": "Undergoing",
       "category": "IRR",
       "categoryLabel": "Rehabilitation",
       "authors": "",
-      "summary": "Real-time analysis of limb rehabilitation motion and effectiveness without skeleton pre-calibration",
+      "summary": "Test description",
       "poster": "",
       "poster": "assets/images/work_microdiffuser.jpg",
       "video": "assets/videos/Rehab3D.mp4",
@@ -75,14 +75,14 @@
       }
     },
     {
-      "title": "3D instrument Real2Sim",
-      "venue": "RSS 2026",
-      "category": "embodied",
-      "categoryLabel": "具身学习",
-      "authors": "First Author, Second Author, Fangxun Zhong*",
-      "summary": "仅利用 30 次人类专家遥操作示范数据，习得满足亚毫米级安全力约束的显微血管打结策略，支持真实双臂手术台零样本平滑部署。",
+      "title": "Unified stable and modular motion control framework of robotic surgical instrument for tasks autonomy",
+      "venue": "IJRR 2023",
+      "category": "SA",
+      "categoryLabel": "Surgery Autonomy",
+      "authors": "",
+      "summary": "Text",
       "poster": "assets/images/work_microdiffuser.jpg",
-      "video": "assets/videos/work_microdiffuser.mp4",
+      "video": "assets/videos/IJRR23.mp4",
       "links": {
         "paper": "https://arxiv.org/",
         "project": "#",
