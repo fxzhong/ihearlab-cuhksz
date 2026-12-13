@@ -54,11 +54,8 @@
       "categoryLabel": "Rehabilitation",
       "authors": "",
       "summary": "Test description",
-      "poster": "",
-      "video": "assets/videos/RehabMuscle.mp4",
-      "links": {
-        "paper": "https://arxiv.org/"
-      }
+      "poster": "assets/images/work_microdiffuser.jpg",
+      "video": "assets/videos/RehabMuscle.mp4"
     },
     {
       "title": "Real-time analysis of limb rehabilitation motion and effectiveness without skeleton pre-calibration",
@@ -67,7 +64,6 @@
       "categoryLabel": "Rehabilitation",
       "authors": "",
       "summary": "Test description",
-      "poster": "",
       "poster": "assets/images/work_microdiffuser.jpg",
       "video": "assets/videos/Rehab3D.mp4",
       "links": {
@@ -81,7 +77,7 @@
       "category": "SA",
       "categoryLabel": "Surgery Autonomy",
       "authors": "",
-      "summary": "Text",
+      "summary": "Text description",
       "poster": "assets/images/work_microdiffuser.jpg",
       "video": "assets/videos/IJRR23.mp4",
       "links": {
