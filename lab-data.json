@@ -54,7 +54,6 @@
       "categoryLabel": "Rehabilitation",
       "authors": "",
       "summary": "Test description",
-      "poster": "assets/images/work_microdiffuser.jpg",
       "video": "assets/videos/RehabMuscles.mp4",
       "links": {
         "paper": "https://arxiv.org/",
@@ -68,7 +67,6 @@
       "categoryLabel": "Rehabilitation",
       "authors": "",
       "summary": "Test description",
-      "poster": "assets/images/work_microdiffuser.jpg",
       "video": "assets/videos/Rehab3D.mp4",
       "links": {
         "paper": "https://arxiv.org/",
@@ -82,7 +80,6 @@
       "categoryLabel": "Surgery Autonomy",
       "authors": "",
       "summary": "Text description",
-      "poster": "assets/images/work_microdiffuser.jpg",
       "video": "assets/videos/IJRR.mp4",
       "links": {
         "paper": "https://arxiv.org/",
@@ -97,7 +94,6 @@
       "categoryLabel": "手术视觉伺服",
       "authors": "First Author, Second Author, Fangxun Zhong*",
       "summary": "克服腔道内弱纹理、高光反射与非刚性形变干扰，实现 45 FPS 实时逼真三维重建与毫米级混合位姿估计。",
-      "poster": "assets/images/work_endogs.jpg",
       "video": "assets/videos/work_endogs.mp4",
       "links": {
         "paper": "https://arxiv.org/",
@@ -112,11 +108,9 @@
       "categoryLabel": "手术视觉伺服",
       "authors": "First Author, Second Author, Fangxun Zhong*",
       "summary": "克服腔道内弱纹理、高光反射与非刚性形变干扰，实现 45 FPS 实时逼真三维重建与毫米级混合位姿估计。",
-      "poster": "assets/images/work_endogs.jpg",
       "video": "assets/videos/work_endogs.mp4",
       "links": {
         "paper": "https://arxiv.org/",
-        "video": "assets/videos/work_endogs.mp4",
         "code": "https://github.com/"
       }
     }
