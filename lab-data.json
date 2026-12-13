@@ -50,24 +50,24 @@
     {
       "title": "Autonomous robot-induced passive limb rehabilitation with adaptive prediction of virtual muscule model",
       "venue": "Undergoing",
-      "category": "Autonomy",
-      "categoryLabel": "IRR",
+      "category": "IRR",
+      "categoryLabel": "Rehabilitation",
       "authors": "",
       "summary": "Test description",
-      "poster": "assets/images/work_deformservo.jpg",
-      "video": "assets/videos/MuscleRehab.mp4",
+      "poster": "",
+      "video": "assets/videos/RehabMuscle.mp4",
       "links": {
       }
     },
     {
       "title": "3D tissue reconstruction",
       "venue": "ICRA 2026 (Oral)",
-      "category": "micro",
-      "categoryLabel": "微纳集群控制",
-      "authors": "First Author, Second Author, Fangxun Zhong*",
-      "summary": "结合计算流体力学先验与多智能体策略优化，实现微纳粒子集群在三维多级分岔血管中的高保持率分流、抗冲刷驻留与靶向汇合。",
-      "poster": "assets/images/work_magswarm.jpg",
-      "video": "assets/videos/work_magswarm.mp4",
+      "category": "IRR",
+      "categoryLabel": "Rehabilitation",
+      "authors": "",
+      "summary": "Real-time analysis of limb rehabilitation motion and effectiveness without skeleton pre-calibration",
+      "poster": "",
+      "video": "assets/videos/Rehab3D.mp4",
       "links": {
         "paper": "https://arxiv.org/",
         "code": "https://github.com/"
