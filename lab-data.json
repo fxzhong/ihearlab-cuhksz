@@ -47,15 +47,14 @@
     { "date": "2015.05", "tag": "Paper", "content": "Our co-authored paper ``Smooth Surface-to-Surface Contact Control for Rope-Base Soft-tip Manipulator'' has been accepted by <b>IEEE Transactions on Automation Science Engineering</b>." }
   ],
   "featuredWorks": [
-     {
-      "title": "Compliant Safe Motion Control Strategies for Unknown Heterogeneous Soft Objects",
-      "venue": "RAL 2026",
-      "category": "RCP",
-      "categoryLabel": "Motion Control",
-      "summary": "Safety-aware autonomous strategy for compliant manipulation of soft objects with unknown heterogeneous deformation, including fracture and local obstruction",
-      "video": "assets/videos/RAL2026.mp4",
+    {
+      "title": "Intelligent Autonomous Robotic Assistant For Endoscopic Surgery",
+      "venue": "Undergoing",
+      "category": "SA",
+      "categoryLabel": "Surgery Autonomy",
+      "summary": "Text description",
+      "video": "assets/videos/SinusRobot.mp4",
       "links": {
-        "paper": "https://ieeexplore.ieee.org/abstract/document/11802945/"
       }
     },
     {
@@ -66,6 +65,17 @@
       "summary": "Text description",
       "video": "assets/videos/SuturingAnimal.mp4",
       "links": {
+      }
+    },
+    {
+      "title": "Compliant Safe Motion Control Strategies for Unknown Heterogeneous Soft Objects",
+      "venue": "RAL 2026",
+      "category": "RCP",
+      "categoryLabel": "Motion Control",
+      "summary": "Safety-aware autonomous strategy for compliant manipulation of soft objects with unknown heterogeneous deformation, including fracture and local obstruction",
+      "video": "assets/videos/RAL2026.mp4",
+      "links": {
+        "paper": "https://ieeexplore.ieee.org/abstract/document/11802945/"
       }
     },
     {
