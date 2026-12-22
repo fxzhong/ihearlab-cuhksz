@@ -47,30 +47,15 @@
     { "date": "2015.05", "tag": "Paper", "content": "Our co-authored paper ``Smooth Surface-to-Surface Contact Control for Rope-Base Soft-tip Manipulator'' has been accepted by <b>IEEE Transactions on Automation Science Engineering</b>." }
   ],
   "featuredWorks": [
-    {
-      "title": "Autonomous robot-induced passive limb rehabilitation with adaptive prediction of virtual muscule models",
-      "venue": "Undergoing",
-      "category": "IRR",
-      "categoryLabel": "Rehabilitation",
-      "authors": "",
-      "summary": "Test description",
-      "video": "assets/videos/RehabMuscles.mp4",
+     {
+      "title": "Compliant Safe Motion Control Strategies for Unknown Heterogeneous Soft Objects",
+      "venue": "RAL 2026",
+      "category": "RCP",
+      "categoryLabel": "Motion Control",
+      "summary": "Safety-aware autonomous strategy for compliant manipulation of soft objects with unknown heterogeneous deformation, including fracture and local obstruction",
+      "video": "assets/videos/RAL2026.mp4",
       "links": {
-        "paper": "https://arxiv.org/",
-        "code": "https://github.com/"
-      }
-    },
-    {
-      "title": "Real-time analysis of limb rehabilitation motion and effectiveness without skeleton pre-calibration",
-      "venue": "Undergoing",
-      "category": "IRR",
-      "categoryLabel": "Rehabilitation",
-      "authors": "",
-      "summary": "Test description",
-      "video": "assets/videos/Rehab3D.mp4",
-      "links": {
-        "paper": "https://arxiv.org/",
-        "code": "https://github.com/"
+        "paper": "https://ieeexplore.ieee.org/abstract/document/11802945/"
       }
     },
     {
@@ -95,6 +80,32 @@
       "authors": "",
       "summary": "A novel interaction perception based data collection and analysis method for revealing high-dimensional information and self correction",
       "video": "assets/videos/TRO2023.mp4",
+      "links": {
+        "paper": "https://arxiv.org/",
+        "code": "https://github.com/"
+      }
+    },
+    {
+      "title": "Autonomous robot-induced passive limb rehabilitation with adaptive prediction of virtual muscule models",
+      "venue": "Undergoing",
+      "category": "IRR",
+      "categoryLabel": "Rehabilitation",
+      "authors": "",
+      "summary": "Test description",
+      "video": "assets/videos/RehabMuscles.mp4",
+      "links": {
+        "paper": "https://arxiv.org/",
+        "code": "https://github.com/"
+      }
+    },
+    {
+      "title": "Real-time analysis of limb rehabilitation motion and effectiveness without skeleton pre-calibration",
+      "venue": "Undergoing",
+      "category": "IRR",
+      "categoryLabel": "Rehabilitation",
+      "authors": "",
+      "summary": "Test description",
+      "video": "assets/videos/Rehab3D.mp4",
       "links": {
         "paper": "https://arxiv.org/",
         "code": "https://github.com/"
