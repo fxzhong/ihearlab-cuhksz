@@ -59,6 +59,16 @@
       }
     },
     {
+      "title": "Dual-Arm Autonomous Suturing on Live Animal Tissues",
+      "venue": "Undergoing",
+      "category": "SA",
+      "categoryLabel": "Surgery Autonomy",
+      "summary": "Text description",
+      "video": "assets/videos/SuturingAnimal.mp4",
+      "links": {
+      }
+    },
+    {
       "title": "Unified stable and modular motion control framework of robotic surgical instrument for tasks autonomy",
       "venue": "IJRR 2023",
       "category": "SA",
