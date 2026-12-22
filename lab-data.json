@@ -91,7 +91,7 @@
       "title": "Compliant Safe Motion Control Strategies for Unknown Hetergeneous Soft Objects",
       "venue": "RAL 2026",
       "category": "RCP",
-      "categoryLabel": "Robot Motion Control",
+      "categoryLabel": "Motion Control",
       "summary": "Safety-aware autonomous strategy for compliant manipulation of soft objects with unknown heterogeneous deformation, including fracture and local obstruction",
       "video": "assets/videos/RAL2026.mp4",
       "links": {
@@ -99,13 +99,13 @@
       }
     },
     {
-      "title": "asd",
-      "venue": "IROS 2025",
-      "category": "surgical",
-      "categoryLabel": "手术视觉伺服",
-      "authors": "First Author, Second Author, Fangxun Zhong*",
-      "summary": "克服腔道内弱纹理、高光反射与非刚性形变干扰，实现 45 FPS 实时逼真三维重建与毫米级混合位姿估计。",
-      "video": "assets/videos/work_endogs.mp4",
+      "title": "Autonomous Hand-Eye Calibration of Robot Manipulators With A Single Feature Point",
+      "venue": "TRO 2023",
+      "category": "RCP",
+      "categoryLabel": "Robot Motion Control",
+      "authors": "",
+      "summary": "A novel interaction perception based data collection and analysis method for revealing high-dimensional information and self correction",
+      "video": "assets/videos/TRO2023.mp4",
       "links": {
         "paper": "https://arxiv.org/",
         "code": "https://github.com/"
