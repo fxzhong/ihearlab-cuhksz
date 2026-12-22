@@ -88,21 +88,18 @@
       }
     },
     {
-      "title": "Instrument-Tissue Safety Awareness",
-      "venue": "IROS 2025",
-      "category": "surgical",
-      "categoryLabel": "手术视觉伺服",
-      "authors": "First Author, Second Author, Fangxun Zhong*",
-      "summary": "克服腔道内弱纹理、高光反射与非刚性形变干扰，实现 45 FPS 实时逼真三维重建与毫米级混合位姿估计。",
-      "video": "assets/videos/work_endogs.mp4",
+      "title": "Compliant Safe Motion Control Strategies for Unknown Hetergeneous Soft Objects",
+      "venue": "RAL 2026",
+      "category": "RCP",
+      "categoryLabel": "Robot Motion Control",
+      "summary": "Safety-aware autonomous strategy for compliant manipulation of soft objects with unknown heterogeneous deformation, including fracture and local obstruction",
+      "video": "assets/videos/RAL2026.mp4",
       "links": {
-        "paper": "https://arxiv.org/",
-        "video": "assets/videos/work_endogs.mp4",
-        "code": "https://github.com/"
+        "paper": "https://ieeexplore.ieee.org/abstract/document/11802945/",
       }
     },
     {
-      "title": "Instrument-Tissue Safety Awareness",
+      "title": "asd",
       "venue": "IROS 2025",
       "category": "surgical",
       "categoryLabel": "手术视觉伺服",
