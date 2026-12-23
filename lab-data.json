@@ -68,6 +68,16 @@
       }
     },
     {
+      "title": "Zero-Shot Dynamic Real-Time 3D Reconstruction from Monocular Image Streaming",
+      "venue": "Undergoing",
+      "category": "3D",
+      "categoryLabel": "3D Reconstruction",
+      "summary": "Degeneracy-resilient real-time tissue reconstruction for laparoscopy: complementary supervision and single-stream projective calibration from monocular images",
+      "video": "assets/videos/3DTissue.mp4",
+      "links": {
+      }
+    },
+    {
       "title": "Compliant Safe Motion Control Strategies for Unknown Heterogeneous Soft Objects",
       "venue": "RAL 2026",
       "category": "RCP",
