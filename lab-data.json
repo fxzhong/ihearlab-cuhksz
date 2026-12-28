@@ -78,6 +78,16 @@
       }
     },
     {
+      "title": "End-To-End Instrument Pose Estimation from Stereo Vision Without Geometric Priors",
+      "venue": "Undergoing",
+      "category": "3D",
+      "categoryLabel": "3D Reconstruction",
+      "summary": "FPN and parallel task heads for segmentation and keypoint detection to feed three specialized temporal branches via robot kinematics",
+      "video": "assets/videos/LIAOCheng.mp4",
+      "links": {
+      }
+    },
+    {
       "title": "Compliant Safe Motion Control Strategies for Unknown Heterogeneous Soft Objects",
       "venue": "RAL 2026",
       "category": "RCP",
