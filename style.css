@@ -272,13 +272,19 @@ body {
   color: var(--accent);
   border-color: var(--border-strong);
 }
-/* 最新研究工作网格 */
+/* 最新研究工作网格 —— 改为三列紧凑排布（原来两列） */
 .works-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(460px, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 6px;
+  align-items: stretch;
 }
-@media (max-width: 600px) {
+/* 中等屏幕（平板）退回两列 */
+@media (max-width: 1024px) {
+  .works-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+/* 小屏（手机）退回一列 */
+@media (max-width: 640px) {
   .works-grid { grid-template-columns: 1fr; }
 }
 .work-card {
@@ -286,6 +292,7 @@ body {
   flex-direction: column;
   padding: 0;
   overflow: hidden;
+  min-width: 0;
 }
 .media-wrapper {
   position: relative;
@@ -333,12 +340,12 @@ body {
   cursor: pointer;
 }
 .video-ctrl-btn:hover { border-color: var(--accent); color: var(--accent); }
-.work-body { padding: 14px 16px; display: flex; flex-direction: column; flex: 1; }
-.work-meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 6px; font-size: 12px; }
+.work-body { padding: 12px 14px; display: flex; flex-direction: column; flex: 1; }
+.work-meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 6px; font-size: 12px; flex-wrap: wrap; }
 .cat-tag { background: rgba(148, 163, 184, 0.12); color: var(--text-secondary); padding: 2px 8px; border-radius: 4px; }
 .authors-text { color: var(--text-muted); }
-.work-title { font-size: 17px; margin-bottom: 6px; line-height: 1.3; }
-.work-summary { font-size: 13.5px; color: var(--text-secondary); line-height: 1.42; margin-bottom: 12px; flex: 1; }
+.work-title { font-size: 16px; margin-bottom: 6px; line-height: 1.3; }
+.work-summary { font-size: 13px; color: var(--text-secondary); line-height: 1.42; margin-bottom: 10px; flex: 1; }
 .work-links { display: flex; gap: 8px; flex-wrap: wrap; }
 .work-link {
   text-decoration: none;
