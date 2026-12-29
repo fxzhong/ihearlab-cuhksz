@@ -47,6 +47,16 @@
     { "date": "2015.05", "tag": "Paper", "content": "Our co-authored paper ``Smooth Surface-to-Surface Contact Control for Rope-Base Soft-tip Manipulator'' has been accepted by <b>IEEE Transactions on Automation Science Engineering</b>." }
   ],
   "featuredWorks": [
+      {
+      "title": "Tissue Physical Awareness in Digital Twin Learned From Real Surgical Videos",
+      "venue": "Undergoing",
+      "category": "3D",
+      "categoryLabel": "3D Perception",
+      "summary": "Text description",
+      "video": "assets/videos/SurgStress.mp4",
+      "links": {
+      }
+    },
     {
       "title": "Intelligent Autonomous Robotic Assistant For Endoscopic Surgery",
       "venue": "Undergoing",
@@ -71,7 +81,7 @@
       "title": "Zero-Shot Dynamic Real-Time 3D Reconstruction from Monocular Image Streaming",
       "venue": "Undergoing",
       "category": "3D",
-      "categoryLabel": "3D Reconstruction",
+      "categoryLabel": "3D Perception",
       "summary": "Degeneracy-resilient real-time tissue reconstruction for laparoscopy: complementary supervision and single-stream projective calibration from monocular images",
       "video": "assets/videos/3DTissue.mp4",
       "links": {
@@ -81,7 +91,7 @@
       "title": "End-To-End Instrument Pose Estimation from Stereo Vision Without Geometric Priors",
       "venue": "Undergoing",
       "category": "3D",
-      "categoryLabel": "3D Reconstruction",
+      "categoryLabel": "3D Perception",
       "summary": "FPN and parallel task heads for segmentation and keypoint detection to feed three specialized temporal branches via robot kinematics",
       "video": "assets/videos/LIAOCheng.mp4",
       "links": {
